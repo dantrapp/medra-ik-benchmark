@@ -1,0 +1,310 @@
+{
+  "n_paths": 10000,
+  "waypoints_per_path": 20,
+  "robots": [
+    {
+      "robot": "YAM",
+      "n_paths": 10000,
+      "replan_paths": 1046,
+      "solvers": [
+        {
+          "solver": "branch_locked_ik",
+          "all_10k": {
+            "clean_paths": 8954,
+            "clean_pct": 89.54,
+            "silent_jump_paths": 0,
+            "silent_jump_steps": 0,
+            "tip_err_gt_1.5mm_paths": 0,
+            "tip_err_gt_1.5mm_steps": 0,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 1046
+          },
+          "on_replan_subset": {
+            "n": 1046,
+            "succeeded_cleanly": 0,
+            "succeeded_cleanly_pct": 0.0,
+            "jumped": 0,
+            "jumped_pct": 0.0,
+            "drifted": 0,
+            "drifted_pct": 0.0,
+            "failed": 1046,
+            "failed_pct": 100.0,
+            "any_jump_paths": 0,
+            "any_drift_paths": 0,
+            "any_cone_paths": 0,
+            "any_fail_paths": 1046
+          }
+        },
+        {
+          "solver": "optik v0.5.3 (1T speed)",
+          "all_10k": {
+            "clean_paths": 6336,
+            "clean_pct": 63.36,
+            "silent_jump_paths": 1367,
+            "silent_jump_steps": 1400,
+            "tip_err_gt_1.5mm_paths": 0,
+            "tip_err_gt_1.5mm_steps": 0,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 2729
+          },
+          "on_replan_subset": {
+            "n": 1046,
+            "succeeded_cleanly": 36,
+            "succeeded_cleanly_pct": 3.4,
+            "jumped": 4,
+            "jumped_pct": 0.4,
+            "drifted": 0,
+            "drifted_pct": 0.0,
+            "failed": 1006,
+            "failed_pct": 96.2,
+            "any_jump_paths": 145,
+            "any_drift_paths": 0,
+            "any_cone_paths": 0,
+            "any_fail_paths": 1006
+          }
+        },
+        {
+          "solver": "optik PR #8 (Newton)",
+          "all_10k": {
+            "clean_paths": 3,
+            "clean_pct": 0.03,
+            "silent_jump_paths": 1,
+            "silent_jump_steps": 1,
+            "tip_err_gt_1.5mm_paths": 9997,
+            "tip_err_gt_1.5mm_steps": 82457,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 0
+          },
+          "on_replan_subset": {
+            "n": 1046,
+            "succeeded_cleanly": 0,
+            "succeeded_cleanly_pct": 0.0,
+            "jumped": 1,
+            "jumped_pct": 0.1,
+            "drifted": 1045,
+            "drifted_pct": 99.9,
+            "failed": 0,
+            "failed_pct": 0.0,
+            "any_jump_paths": 1,
+            "any_drift_paths": 1046,
+            "any_cone_paths": 0,
+            "any_fail_paths": 0
+          }
+        },
+        {
+          "solver": "mink + ConeLimit (plain)",
+          "all_10k": {
+            "clean_paths": 8540,
+            "clean_pct": 85.4,
+            "silent_jump_paths": 371,
+            "silent_jump_steps": 830,
+            "tip_err_gt_1.5mm_paths": 1459,
+            "tip_err_gt_1.5mm_steps": 6102,
+            "cone_viol_paths": 600,
+            "cone_viol_steps": 1797,
+            "fail_paths": 0
+          },
+          "on_replan_subset": {
+            "n": 1046,
+            "succeeded_cleanly": 47,
+            "succeeded_cleanly_pct": 4.5,
+            "jumped": 353,
+            "jumped_pct": 33.7,
+            "drifted": 646,
+            "drifted_pct": 61.8,
+            "failed": 0,
+            "failed_pct": 0.0,
+            "any_jump_paths": 353,
+            "any_drift_paths": 998,
+            "any_cone_paths": 591,
+            "any_fail_paths": 0
+          }
+        },
+        {
+          "solver": "PyRoki (JAX CPU)",
+          "all_10k": {
+            "clean_paths": 8872,
+            "clean_pct": 88.72,
+            "silent_jump_paths": 35,
+            "silent_jump_steps": 39,
+            "tip_err_gt_1.5mm_paths": 1128,
+            "tip_err_gt_1.5mm_steps": 4515,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 169
+          },
+          "on_replan_subset": {
+            "n": 1046,
+            "succeeded_cleanly": 73,
+            "succeeded_cleanly_pct": 7.0,
+            "jumped": 28,
+            "jumped_pct": 2.7,
+            "drifted": 776,
+            "drifted_pct": 74.2,
+            "failed": 169,
+            "failed_pct": 16.2,
+            "any_jump_paths": 34,
+            "any_drift_paths": 973,
+            "any_cone_paths": 0,
+            "any_fail_paths": 169
+          }
+        }
+      ]
+    },
+    {
+      "robot": "UR3e",
+      "n_paths": 10000,
+      "replan_paths": 379,
+      "solvers": [
+        {
+          "solver": "branch_locked_ik",
+          "all_10k": {
+            "clean_paths": 9621,
+            "clean_pct": 96.21,
+            "silent_jump_paths": 0,
+            "silent_jump_steps": 0,
+            "tip_err_gt_1.5mm_paths": 0,
+            "tip_err_gt_1.5mm_steps": 0,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 379
+          },
+          "on_replan_subset": {
+            "n": 379,
+            "succeeded_cleanly": 0,
+            "succeeded_cleanly_pct": 0.0,
+            "jumped": 0,
+            "jumped_pct": 0.0,
+            "drifted": 0,
+            "drifted_pct": 0.0,
+            "failed": 379,
+            "failed_pct": 100.0,
+            "any_jump_paths": 0,
+            "any_drift_paths": 0,
+            "any_cone_paths": 0,
+            "any_fail_paths": 379
+          }
+        },
+        {
+          "solver": "optik v0.5.3 (1T speed)",
+          "all_10k": {
+            "clean_paths": 3596,
+            "clean_pct": 35.96,
+            "silent_jump_paths": 5753,
+            "silent_jump_steps": 9255,
+            "tip_err_gt_1.5mm_paths": 2,
+            "tip_err_gt_1.5mm_steps": 2,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 1512
+          },
+          "on_replan_subset": {
+            "n": 379,
+            "succeeded_cleanly": 24,
+            "succeeded_cleanly_pct": 6.3,
+            "jumped": 146,
+            "jumped_pct": 38.5,
+            "drifted": 0,
+            "drifted_pct": 0.0,
+            "failed": 209,
+            "failed_pct": 55.1,
+            "any_jump_paths": 263,
+            "any_drift_paths": 0,
+            "any_cone_paths": 0,
+            "any_fail_paths": 209
+          }
+        },
+        {
+          "solver": "optik PR #8 (Newton)",
+          "all_10k": {
+            "clean_paths": 29,
+            "clean_pct": 0.29,
+            "silent_jump_paths": 2553,
+            "silent_jump_steps": 3926,
+            "tip_err_gt_1.5mm_paths": 9955,
+            "tip_err_gt_1.5mm_steps": 81138,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 0
+          },
+          "on_replan_subset": {
+            "n": 379,
+            "succeeded_cleanly": 0,
+            "succeeded_cleanly_pct": 0.0,
+            "jumped": 144,
+            "jumped_pct": 38.0,
+            "drifted": 235,
+            "drifted_pct": 62.0,
+            "failed": 0,
+            "failed_pct": 0.0,
+            "any_jump_paths": 144,
+            "any_drift_paths": 379,
+            "any_cone_paths": 0,
+            "any_fail_paths": 0
+          }
+        },
+        {
+          "solver": "mink + ConeLimit (plain)",
+          "all_10k": {
+            "clean_paths": 9137,
+            "clean_pct": 91.37,
+            "silent_jump_paths": 142,
+            "silent_jump_steps": 291,
+            "tip_err_gt_1.5mm_paths": 859,
+            "tip_err_gt_1.5mm_steps": 3955,
+            "cone_viol_paths": 149,
+            "cone_viol_steps": 323,
+            "fail_paths": 0
+          },
+          "on_replan_subset": {
+            "n": 379,
+            "succeeded_cleanly": 51,
+            "succeeded_cleanly_pct": 13.5,
+            "jumped": 115,
+            "jumped_pct": 30.3,
+            "drifted": 213,
+            "drifted_pct": 56.2,
+            "failed": 0,
+            "failed_pct": 0.0,
+            "any_jump_paths": 115,
+            "any_drift_paths": 326,
+            "any_cone_paths": 115,
+            "any_fail_paths": 0
+          }
+        },
+        {
+          "solver": "PyRoki (JAX CPU)",
+          "all_10k": {
+            "clean_paths": 9651,
+            "clean_pct": 96.51,
+            "silent_jump_paths": 12,
+            "silent_jump_steps": 14,
+            "tip_err_gt_1.5mm_paths": 349,
+            "tip_err_gt_1.5mm_steps": 1309,
+            "cone_viol_paths": 0,
+            "cone_viol_steps": 0,
+            "fail_paths": 1
+          },
+          "on_replan_subset": {
+            "n": 379,
+            "succeeded_cleanly": 97,
+            "succeeded_cleanly_pct": 25.6,
+            "jumped": 10,
+            "jumped_pct": 2.6,
+            "drifted": 271,
+            "drifted_pct": 71.5,
+            "failed": 1,
+            "failed_pct": 0.3,
+            "any_jump_paths": 10,
+            "any_drift_paths": 282,
+            "any_cone_paths": 0,
+            "any_fail_paths": 1
+          }
+        }
+      ]
+    }
+  ]
+}

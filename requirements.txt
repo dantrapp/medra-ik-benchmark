@@ -1,0 +1,16 @@
+# Python 3.12+ (tested on Python 3.12.16, Apple Silicon arm64)
+# Note: install optik-py from medra-ai/optik release v0.5.3+medra wheel:
+#   pip install https://github.com/medra-ai/optik/releases/download/v0.5.3%2Bmedra/optik_py-0.5.3%2Bmedra-cp38-abi3-macosx_10_12_universal2.whl
+# Note: install pyroki from GitHub (pinned commit 388e43e):
+#   pip install git+https://github.com/chungmin99/pyroki.git@388e43e
+mink==1.4.0
+mujoco==4.0.1
+daqp==0.11.2
+quadprog==0.11.14
+qpsolvers==4.13.0
+jax==0.12.1
+jaxlib==0.12.1
+jaxlie==1.5.0
+yourdfpy==0.0.60
+scipy==1.18.1
+numpy==2.5.5

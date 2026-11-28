@@ -1,0 +1,63 @@
+{
+  "n_paths": 10000,
+  "waypoints_per_path": 20,
+  "step_cap_rad": 0.5,
+  "pos_tol_mm": 1.5,
+  "cone_tol_deg": 30.5,
+  "robots": [
+    {
+      "robot": "YAM",
+      "paths": 10000,
+      "waypoints_per_path": 20,
+      "solved_paths": 9029,
+      "solved_pct": 90.29,
+      "direct": 8981,
+      "direct_pct": 89.81,
+      "lookahead": 29,
+      "lookahead_pct": 0.29,
+      "reconfigure": 19,
+      "reconfigure_pct": 0.19,
+      "infeasible": 971,
+      "infeasible_pct": 9.71,
+      "infeasible_reasons": {
+        "tip_pos_error": 711,
+        "cone_violation": 145,
+        "step_cap_exceeded": 115
+      },
+      "silent_jumps": 0,
+      "pos_violations": 0,
+      "cone_violations": 0,
+      "max_jump_rad": 0.4963,
+      "max_pos_err_mm": 1.4944,
+      "max_cone_deg": 30.38,
+      "elapsed_s": 34.5
+    },
+    {
+      "robot": "UR3e",
+      "paths": 10000,
+      "waypoints_per_path": 20,
+      "solved_paths": 9899,
+      "solved_pct": 98.99,
+      "direct": 9620,
+      "direct_pct": 96.2,
+      "lookahead": 275,
+      "lookahead_pct": 2.75,
+      "reconfigure": 4,
+      "reconfigure_pct": 0.04,
+      "infeasible": 101,
+      "infeasible_pct": 1.01,
+      "infeasible_reasons": {
+        "tip_pos_error": 97,
+        "step_cap_exceeded": 2,
+        "cone_violation": 2
+      },
+      "silent_jumps": 0,
+      "pos_violations": 0,
+      "cone_violations": 0,
+      "max_jump_rad": 0.4924,
+      "max_pos_err_mm": 1.4975,
+      "max_cone_deg": 30.21,
+      "elapsed_s": 25.5
+    }
+  ]
+}

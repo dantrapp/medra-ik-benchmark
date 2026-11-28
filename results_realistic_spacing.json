@@ -1,0 +1,74 @@
+{
+  "n_paths": 1000,
+  "n_waypoints": 50,
+  "robots": {
+    "YAM": {
+      "spacing": {
+        "l2_p50_rad": 0.0217,
+        "l2_p95_rad": 0.0383,
+        "pos_p50_mm": 4.21,
+        "pos_p95_mm": 9.09
+      },
+      "branch_locked_ik": {
+        "modes": {
+          "direct": 896,
+          "lookahead": 1,
+          "reconfigure": 1,
+          "infeasible": 102
+        },
+        "solved": 898,
+        "jumps": 0,
+        "drifts": 0,
+        "cones": 0
+      },
+      "optik_v053_1t": {
+        "clean": 656,
+        "jumps": 112,
+        "drifts": 0,
+        "cones": 0,
+        "fails": 279
+      },
+      "mink_plain": {
+        "clean": 853,
+        "jumps": 55,
+        "drifts": 147,
+        "cones": 74,
+        "fails": 0
+      }
+    },
+    "UR3e": {
+      "spacing": {
+        "l2_p50_rad": 0.0214,
+        "l2_p95_rad": 0.0404,
+        "pos_p50_mm": 3.74,
+        "pos_p95_mm": 9.07
+      },
+      "branch_locked_ik": {
+        "modes": {
+          "direct": 964,
+          "lookahead": 21,
+          "reconfigure": 0,
+          "infeasible": 15
+        },
+        "solved": 985,
+        "jumps": 0,
+        "drifts": 0,
+        "cones": 0
+      },
+      "optik_v053_1t": {
+        "clean": 305,
+        "jumps": 637,
+        "drifts": 0,
+        "cones": 0,
+        "fails": 151
+      },
+      "mink_plain": {
+        "clean": 912,
+        "jumps": 24,
+        "drifts": 88,
+        "cones": 20,
+        "fails": 0
+      }
+    }
+  }
+}

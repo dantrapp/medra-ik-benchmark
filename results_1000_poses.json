@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "machine": "arm64",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "cpu_count": 10,
+    "python": "3.12.16",
+    "optik_version": "0.5.3+medra",
+    "jax_version": "0.12.1",
+    "mink_version": "1.4.0",
+    "mujoco_version": "4.0.1",
+    "pyroki_version": "0.0.0",
+    "pos_tol_mm": 1.0,
+    "rot_tol_mrad": 10.0,
+    "n_poses": 1000
+  },
+  "robots": [
+    {
+      "robot": "YAM",
+      "urdf": "yam_kinematics.urdf",
+      "n_poses": 1000,
+      "regimes": {
+        "global_random_seed": [
+          {
+            "solver": "optik v0.5.3 (1 thread, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.073,
+            "p95_ms": 0.2822,
+            "mean_ms": 0.1047,
+            "median_pos_err_mm": 0.03657,
+            "p95_pos_err_mm": 0.08446,
+            "median_rot_err_mrad": 0.02,
+            "p95_rot_err_mrad": 0.06464
+          },
+          {
+            "solver": "optik v0.5.3 (10 threads, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0713,
+            "p95_ms": 0.1223,
+            "mean_ms": 0.0781,
+            "median_pos_err_mm": 0.03797,
+            "p95_pos_err_mm": 0.08498,
+            "median_rot_err_mrad": 0.02012,
+            "p95_rot_err_mrad": 0.06245
+          },
+          {
+            "solver": "mink 1.4.0 (MuJoCo+DAQP)",
+            "n": 1000,
+            "success_count": 455,
+            "success_rate_pct": 45.5,
+            "median_ms": 2.4993,
+            "p95_ms": 3.2189,
+            "mean_ms": 1.7026,
+            "median_pos_err_mm": 0.29756,
+            "p95_pos_err_mm": 0.49322,
+            "median_rot_err_mrad": 0.02867,
+            "p95_rot_err_mrad": 0.33647
+          },
+          {
+            "solver": "PyRoki (JAX CPU, dense_cholesky)",
+            "n": 1000,
+            "success_count": 444,
+            "success_rate_pct": 44.4,
+            "median_ms": 0.1515,
+            "p95_ms": 0.2473,
+            "mean_ms": 0.1589,
+            "median_pos_err_mm": 7e-05,
+            "p95_pos_err_mm": 0.00017,
+            "median_rot_err_mrad": 0.0002,
+            "p95_rot_err_mrad": 0.00041,
+            "jit_compile_s": 0.62
+          }
+        ],
+        "warm_start_0.2rad": [
+          {
+            "solver": "optik v0.5.3 (1 thread, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0345,
+            "p95_ms": 0.0508,
+            "mean_ms": 0.0444,
+            "median_pos_err_mm": 0.04263,
+            "p95_pos_err_mm": 0.08693,
+            "median_rot_err_mrad": 0.01763,
+            "p95_rot_err_mrad": 0.05873
+          },
+          {
+            "solver": "optik v0.5.3 (10 threads, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0575,
+            "p95_ms": 0.0993,
+            "mean_ms": 0.0632,
+            "median_pos_err_mm": 0.03972,
+            "p95_pos_err_mm": 0.08725,
+            "median_rot_err_mrad": 0.01856,
+            "p95_rot_err_mrad": 0.06003
+          },
+          {
+            "solver": "mink 1.4.0 (MuJoCo+DAQP)",
+            "n": 1000,
+            "success_count": 999,
+            "success_rate_pct": 99.9,
+            "median_ms": 0.1093,
+            "p95_ms": 0.414,
+            "mean_ms": 0.1591,
+            "median_pos_err_mm": 0.28624,
+            "p95_pos_err_mm": 0.48746,
+            "median_rot_err_mrad": 0.03624,
+            "p95_rot_err_mrad": 0.63033
+          },
+          {
+            "solver": "PyRoki (JAX CPU, dense_cholesky)",
+            "n": 1000,
+            "success_count": 992,
+            "success_rate_pct": 99.2,
+            "median_ms": 0.07,
+            "p95_ms": 0.1109,
+            "mean_ms": 0.0744,
+            "median_pos_err_mm": 7e-05,
+            "p95_pos_err_mm": 0.00016,
+            "median_rot_err_mrad": 0.00019,
+            "p95_rot_err_mrad": 0.00036,
+            "jit_compile_s": 0.48
+          }
+        ]
+      }
+    },
+    {
+      "robot": "UR3e",
+      "urdf": "ur3e_kinematics.urdf",
+      "n_poses": 1000,
+      "regimes": {
+        "global_random_seed": [
+          {
+            "solver": "optik v0.5.3 (1 thread, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.1264,
+            "p95_ms": 0.5273,
+            "mean_ms": 0.1857,
+            "median_pos_err_mm": 0.0363,
+            "p95_pos_err_mm": 0.08629,
+            "median_rot_err_mrad": 0.02132,
+            "p95_rot_err_mrad": 0.06251
+          },
+          {
+            "solver": "optik v0.5.3 (10 threads, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0839,
+            "p95_ms": 0.1688,
+            "mean_ms": 0.0937,
+            "median_pos_err_mm": 0.03794,
+            "p95_pos_err_mm": 0.08353,
+            "median_rot_err_mrad": 0.02109,
+            "p95_rot_err_mrad": 0.06196
+          },
+          {
+            "solver": "mink 1.4.0 (MuJoCo+DAQP)",
+            "n": 1000,
+            "success_count": 285,
+            "success_rate_pct": 28.5,
+            "median_ms": 2.588,
+            "p95_ms": 2.9833,
+            "mean_ms": 2.0779,
+            "median_pos_err_mm": 0.32533,
+            "p95_pos_err_mm": 0.49487,
+            "median_rot_err_mrad": 0.02911,
+            "p95_rot_err_mrad": 0.26043
+          },
+          {
+            "solver": "PyRoki (JAX CPU, dense_cholesky)",
+            "n": 1000,
+            "success_count": 269,
+            "success_rate_pct": 26.9,
+            "median_ms": 0.2078,
+            "p95_ms": 0.3073,
+            "mean_ms": 0.2132,
+            "median_pos_err_mm": 6e-05,
+            "p95_pos_err_mm": 0.00014,
+            "median_rot_err_mrad": 0.00016,
+            "p95_rot_err_mrad": 0.00035,
+            "jit_compile_s": 0.55
+          }
+        ],
+        "warm_start_0.2rad": [
+          {
+            "solver": "optik v0.5.3 (1 thread, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0364,
+            "p95_ms": 0.0564,
+            "mean_ms": 0.0449,
+            "median_pos_err_mm": 0.04173,
+            "p95_pos_err_mm": 0.0878,
+            "median_rot_err_mrad": 0.01441,
+            "p95_rot_err_mrad": 0.05579
+          },
+          {
+            "solver": "optik v0.5.3 (10 threads, speed)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.0632,
+            "p95_ms": 0.1157,
+            "mean_ms": 0.0691,
+            "median_pos_err_mm": 0.03991,
+            "p95_pos_err_mm": 0.08625,
+            "median_rot_err_mrad": 0.01653,
+            "p95_rot_err_mrad": 0.05944
+          },
+          {
+            "solver": "mink 1.4.0 (MuJoCo+DAQP)",
+            "n": 1000,
+            "success_count": 998,
+            "success_rate_pct": 99.8,
+            "median_ms": 0.1131,
+            "p95_ms": 0.5239,
+            "mean_ms": 0.1912,
+            "median_pos_err_mm": 0.30921,
+            "p95_pos_err_mm": 0.49175,
+            "median_rot_err_mrad": 0.03572,
+            "p95_rot_err_mrad": 0.48903
+          },
+          {
+            "solver": "PyRoki (JAX CPU, dense_cholesky)",
+            "n": 1000,
+            "success_count": 996,
+            "success_rate_pct": 99.6,
+            "median_ms": 0.0887,
+            "p95_ms": 0.1318,
+            "mean_ms": 0.0937,
+            "median_pos_err_mm": 5e-05,
+            "p95_pos_err_mm": 0.00012,
+            "median_rot_err_mrad": 0.00015,
+            "p95_rot_err_mrad": 0.0003,
+            "jit_compile_s": 0.54
+          }
+        ]
+      }
+    },
+    {
+      "robot": "YAM_MJCF",
+      "xml": "yam.xml",
+      "n_poses": 1000,
+      "regimes": {
+        "global_random_seed": [
+          {
+            "solver": "mink 1.4.0 (yam.xml native MJCF)",
+            "n": 1000,
+            "success_count": 373,
+            "success_rate_pct": 37.3,
+            "median_ms": 2.5705,
+            "p95_ms": 2.7982,
+            "mean_ms": 1.749,
+            "median_pos_err_mm": 0.21931,
+            "p95_pos_err_mm": 0.48342,
+            "median_rot_err_mrad": 0.01397,
+            "p95_rot_err_mrad": 0.31553
+          }
+        ],
+        "warm_start_0.2rad": [
+          {
+            "solver": "mink 1.4.0 (yam.xml native MJCF)",
+            "n": 1000,
+            "success_count": 1000,
+            "success_rate_pct": 100.0,
+            "median_ms": 0.1079,
+            "p95_ms": 0.2532,
+            "mean_ms": 0.1215,
+            "median_pos_err_mm": 0.20282,
+            "p95_pos_err_mm": 0.4798,
+            "median_rot_err_mrad": 0.02264,
+            "p95_rot_err_mrad": 0.79171
+          }
+        ]
+      }
+    }
+  ]
+}
